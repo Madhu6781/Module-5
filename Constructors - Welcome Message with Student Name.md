@@ -12,8 +12,6 @@ To write a Python program that creates a **Student** class with a **default cons
 
 ## 🧾 Program
 
-See [`Question-1.py`](Question-1.py)
-
 ```python
 class Student:
     def __init__(self):

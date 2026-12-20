@@ -27,8 +27,6 @@ To write a Python program that uses multilevel inheritance to get and display a 
 
 ## Program
 
-See [`Question-4.py`](Question-4.py)
-
 ```python
 class Parent:
     def __init__(self, name):

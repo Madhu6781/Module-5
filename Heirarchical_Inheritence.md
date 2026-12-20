@@ -32,8 +32,6 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 
 ## Program
 
-See [`Question-3.py`](Question-3.py)
-
 ```python
 class Details:
     def __init__(self, name, age):

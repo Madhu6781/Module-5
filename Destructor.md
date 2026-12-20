@@ -22,8 +22,6 @@ The program defines a class `Demo` with:
    - Delete the object using the `del` keyword.
 ## Program
 
-See [`Question-2.py`](Question-2.py)
-
 ```python
 class Demo:
     def __init__(self):

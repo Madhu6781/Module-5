@@ -25,8 +25,6 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
 
 ## 💻 Program 
 
-See [`Question-5.py`](Question-5.py)
-
 ```python
 class Calculation1:
     def Summation(self, a, b):
