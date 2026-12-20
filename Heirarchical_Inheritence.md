@@ -32,7 +32,7 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 
 ## Program
 
-See [`Question-5.py`](Question-5.py)
+See [`Question-3.py`](Question-3.py)
 
 ```python
 class Details:
@@ -96,5 +96,5 @@ pat.getPatientDetails()
 
 ## Sample Output
 
-![Question-5.py Output](screenshots/Question-5.png)
+![Question-3.py Output](screenshots/Question-3.png)
 

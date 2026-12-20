@@ -1,57 +1,24 @@
-class Details:
-    def __init__(self, name, age):
-        self.name = name
-        self.age = age
-
-    def getName(self):
-        return self.name
-
-    def getAge(self):
-        return self.age
+class Calculation1:
+    def Summation(self, a, b):
+        return a + b
 
 
-class Employee(Details):
-    def __init__(self, name, age, employee_id, department):
-        super().__init__(name, age)
-        self.employee_id = employee_id
-        self.department = department
-
-    def getEmployeeDetails(self):
-        print(f"Employee ID: {self.employee_id}")
-        print(f"Name: {self.getName()}")
-        print(f"Age: {self.getAge()}")
-        print(f"Department: {self.department}")
+class Calculation2:
+    def Subtraction(self, a, b):
+        return a - b
 
 
-class Patient(Details):
-    def __init__(self, name, age, patient_id, disease):
-        super().__init__(name, age)
-        self.patient_id = patient_id
-        self.disease = disease
-
-    def getPatientDetails(self):
-        print(f"Patient ID: {self.patient_id}")
-        print(f"Name: {self.getName()}")
-        print(f"Age: {self.getAge()}")
-        print(f"Disease: {self.disease}")
+class Derived(Calculation1, Calculation2):
+    def Division(self, a, b):
+        if b == 0:
+            return "Undefined (division by zero)"
+        return a / b
 
 
-print("--- Enter Employee Details ---")
-e_name = input("Enter employee name: ")
-e_age = int(input("Enter employee age: "))
-e_id = input("Enter employee ID: ")
-e_dept = input("Enter department: ")
-emp = Employee(e_name, e_age, e_id, e_dept)
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
 
-print("\n--- Enter Patient Details ---")
-p_name = input("Enter patient name: ")
-p_age = int(input("Enter patient age: "))
-p_id = input("Enter patient ID: ")
-p_disease = input("Enter disease: ")
-pat = Patient(p_name, p_age, p_id, p_disease)
-
-print("\n--- Employee Information ---")
-emp.getEmployeeDetails()
-
-print("\n--- Patient Information ---")
-pat.getPatientDetails()
+d = Derived()
+print("Summation:", d.Summation(num1, num2))
+print("Subtraction:", d.Subtraction(num1, num2))
+print("Division:", d.Division(num1, num2))

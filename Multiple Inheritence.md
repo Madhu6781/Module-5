@@ -25,7 +25,7 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
 
 ## 💻 Program 
 
-See [`Question-3.py`](Question-3.py)
+See [`Question-5.py`](Question-5.py)
 
 ```python
 class Calculation1:
@@ -56,5 +56,5 @@ print("Division:", d.Division(num1, num2))
 
 ## Output Example
 
-![Question-3.py Output](screenshots/Question-3.png)
+![Question-5.py Output](screenshots/Question-5.png)
 
